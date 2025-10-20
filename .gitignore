@@ -1,0 +1,39 @@
+# Dataset
+../data/
+data/
+*.zip
+
+# Training outputs
+TF/training/*.ckpt
+TF/training/*.npy
+TF/training/*.index
+TF/training/*.data-*
+TF/training/checkpoint
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Plots
+*.png
+*.pdf
+*.svg
+figures/

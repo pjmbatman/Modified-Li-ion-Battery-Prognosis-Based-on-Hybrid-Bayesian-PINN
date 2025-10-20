@@ -132,6 +132,8 @@ Examples:
     # Data preparation arguments
     parser.add_argument("--all-data", action="store_true",
                        help="[data] Prepare all data variants")
+    parser.add_argument("--auto-download", action="store_true",
+                       help="[data] Automatically download dataset if missing")
 
     # Random walk arguments
     parser.add_argument("--battery", type=int, default=3,
@@ -185,7 +187,10 @@ Examples:
     try:
         # Route to appropriate scenario with arguments
         if args.scenario == "data":
-            scenario["function"](include_optional=args.all_data)
+            scenario["function"](
+                include_optional=args.all_data,
+                auto_download=args.auto_download
+            )
 
         elif args.scenario == "basic":
             scenario["function"](skip_training=args.eval_only)
